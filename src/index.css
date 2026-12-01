@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Manrope:wght@400;500;600&family=DM+Mono:wght@400;500&family=Libre+Caslon+Display&family=Work+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Manrope:wght@400;500;600&family=DM+Mono:wght@400;500&family=Libre+Caslon+Display&family=Work+Sans:wght@400;500;600;700&family=Gilda+Display&family=Karla:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -9,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #6b2433;
-  --primary-cta-text: #fbf3f1;
-  --secondary-cta: #f1dedb;
-  --secondary-cta-text: #6b2433;
-  --background-accent: #f1dedb;
+  --primary-cta: #7a1f4f;
+  --primary-cta-text: #f9f1f0;
+  --secondary-cta: #efdde0;
+  --secondary-cta-text: #7a1f4f;
+  --background-accent: #efdde0;
 
-  --background: #fbf3f1;
-  --foreground: #6b2433;
-  --card: #f5e6e3;
+  --background: #f9f1f0;
+  --foreground: #7a1f4f;
+  --card: #f5e6e8;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,25 +25,25 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #efe6e4;
-  --muted-foreground: #7d3f4a;
+  --muted: #ece4e2;
+  --muted-foreground: #8a4466;
   --accent: var(--background-accent);
-  --accent-foreground: #6b2433;
-  --deep: #2b0f15;
-  --brand: #6b2433;
-  --sand: #f1dedb;
-  --deep-foreground: #fbf3f1;
+  --accent-foreground: #7a1f4f;
+  --deep: #2e0f20;
+  --brand: #7a1f4f;
+  --sand: #efdde0;
+  --deep-foreground: #f9f1f0;
   --destructive: #ad0000;
   --destructive-foreground: #f8f5e9;
-  --border: #ecdcd8;
-  --input: #6b2433;
+  --border: #ecdcdd;
+  --input: #7a1f4f;
   --ring: var(--primary-cta);
-  --tint-1: #f5e6e3;
-  --tint-2: #f3e2df;
-  --tint-3: #efe6e4;
+  --tint-1: #f5e6e8;
+  --tint-2: #f2e0e6;
+  --tint-3: #ece4e2;
 
-  --font-heading: "Libre Caslon Display", Georgia, "Times New Roman", serif;
-  --font-body: "Work Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Gilda Display", Georgia, "Times New Roman", serif;
+  --font-body: "Karla", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "DM Mono", ui-monospace, Menlo, monospace;
   --heading-weight: 400;
   --heading-tracking: -0.045em;
@@ -130,14 +130,14 @@
     margin: 0;
     background-color: var(--background);
     color: var(--foreground);
-    font-family: "Work Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Karla", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: 400;
     letter-spacing: -0.01em;
     min-height: 100vh;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Libre Caslon Display", Georgia, "Times New Roman", serif;
+    font-family: "Gilda Display", Georgia, "Times New Roman", serif;
     font-weight: var(--heading-weight);
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
@@ -295,16 +295,16 @@
 [data-tone="deep"] {
   --background: var(--deep);
   --foreground: var(--deep-foreground);
-  --card: #f5e6e3;
+  --card: #f5e6e8;
   --card-foreground: var(--deep-foreground);
   --primary: var(--deep-foreground);
   --primary-foreground: var(--deep);
   --secondary: #e3e6f1;
   --secondary-foreground: var(--deep-foreground);
-  --muted: #efe6e4;
-  --muted-foreground: #7d3f4a;
-  --border: #ecdcd8;
-  --input: #6b2433;
+  --muted: #ece4e2;
+  --muted-foreground: #8a4466;
+  --border: #ecdcdd;
+  --input: #7a1f4f;
   --ring: var(--deep-foreground);
   background-color: var(--background);
   color: var(--foreground);
