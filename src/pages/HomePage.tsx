@@ -24,7 +24,7 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroWordmarkWindow" data-webild-section-id="HeroWordmarkWindow-1" data-section="hero" data-scene>
         <HeroWordmarkWindow
           title="SEONGSU COFFEE"
-          description="성수동 골목 안에서 매일 아침 직접 로스팅한 신선한 스페셜티 커피와 따뜻한 휴식을 선사합니다."
+          description="성수동 골목 안에서 매일 아침 직접 로스팅한 신 (테스트)선한 스페셜티 커피와 따뜻한 휴식을 선사합니다."
           imageSrc="https://img.b2bpic.net/free-photo/coffee-cup_1339-4976.jpg"
           imageAlt="white coffee cup on table"
           leftLabel="/성수동 스페셜티 커피"
