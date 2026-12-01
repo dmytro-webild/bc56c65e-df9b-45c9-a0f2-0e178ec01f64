@@ -17,22 +17,22 @@ export default function HomePage() {
           "https://img.b2bpic.net/free-photo/crop-hands-holding-cup-coffee_23-2147765433.jpg",
           "https://img.b2bpic.net/free-photo/white-coffee-roasted-beans-black_1303-1937.jpg"
         ]}
-        label="/신선한 원두 정성 로스팅 중"
+        label="/스페셜티 원두 당일 로스팅 중"
         caption="/성수동 SEONGSU COFFEE"
       />
 
       <div id="hero" data-webild-section="HeroWordmarkWindow" data-webild-section-id="HeroWordmarkWindow-1" data-section="hero" data-scene>
         <HeroWordmarkWindow
           title="SEONGSU COFFEE"
-          description="성수동 골목 안에서 매일 아침 직접 로스팅한 신 (테스트)선한 스페셜티 커피와 따뜻한 휴식을 선사합니다."
+          description="매일 아침 엄선된 최고 등급 스페셜티 생두를 직접 당일 직화 로스팅합니다. 일반 프랜차이즈 커피와 차별화된 깊은 아로마와 섬세한 미디엄 로스팅의 풍미를 성수동 로스터리에서 경험해 보세요."
           imageSrc="https://img.b2bpic.net/free-photo/coffee-cup_1339-4976.jpg"
           imageAlt="white coffee cup on table"
-          leftLabel="/성수동 스페셜티 커피"
+          leftLabel="/스페셜티 직화 로스터리"
           rightLabel="/아래로 스크롤"
           marquee={[
-            "매일 아침 직접 로스팅",
-            "성수동 스페셜티 카페",
-            "정성스러운 핸드드립"
+            "산지 엄선 스페셜티 생두",
+            "당일 자체 직화 로스팅",
+            "정교한 맞춤 핸드드립"
           ]}
           introDelay={3}
           handoff
